@@ -1,0 +1,35 @@
+body{
+    background-color: rgb(228, 224, 215);
+}
+.timerContainer{
+    display: flex;
+    flex-direction: column;
+   background-color: white;
+    justify-content: center;
+    align-items: center;
+    height:100px;
+    position: absolute;
+    top:50%;
+    left:50%;
+    padding: 5px;
+
+  
+}
+
+.btns{
+    display: flex;
+    gap:10px;
+
+}
+
+#startBtn{
+    background-color: lightgreen;
+}
+
+#stopBtn{
+    background-color: lightcoral;
+}
+
+#resetBtn{
+    background-color: lightblue;
+}
